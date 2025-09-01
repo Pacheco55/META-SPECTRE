@@ -201,7 +201,7 @@ Modificación profesional de metadatos con vista previa en tiempo real
 
 ## ⚡ Descarga Ahora
 
-**[📥 Descargar META SPECTRE v1.5](../../releases/latest)**
+**[📥 Descargar META SPECTRE v1.5]([../../releases/latest](https://github.com/Pacheco55/META-SPECTRE/archive/refs/heads/main.zip))**
 
 *Herramienta profesional de análisis de metadatos - Lista para usar - Sin instalación compleja*
 
